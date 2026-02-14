@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #2c2c44; /* Dark background */
+  font-family: 'Bungee', cursive;
+  color: white;
+}
+
+.game-container {
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 25px;
+  font-size: 40px;
+  color: #00f5ff;
+  text-shadow: 0 0 15px #00f5ff;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 110px);
+  grid-template-rows: repeat(3, 110px);
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.cell {
+  background-color: #1c1c2e;
+  border: 3px solid #ff00ff;
+  box-shadow: 0 0 15px #ff00ff;
+  font-size: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+  color: #39ff14; /* Neon green */
+}
+
+.cell:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #ff00ff;
+}
+
+.reset-btn {
+  padding: 12px 25px;
+  background: #00f5ff;
+  border: none;
+  font-family: 'Bungee', cursive;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.reset-btn:hover {
+  background: #39ff14;
+  transform: scale(1.05);
+}
+.cell {
+  font-size: 70px;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 900;
+}
+
+.x-mark {
+  color: transparent;
+  -webkit-text-stroke: 3px #00f5ff; /* Electric Blue */
+  text-shadow:
+    0 0 10px #00f5ff,
+    0 0 20px #00f5ff,
+    0 0 40px #00f5ff;
+}
+
+.o-mark {
+  color: transparent;
+  -webkit-text-stroke: 3px #ff00aa; /* Neon Pink */
+  text-shadow:
+    0 0 10px #ff00aa,
+    0 0 20px #ff00aa,
+    0 0 40px #ff00aa;
+}
+.result {
+  font-size: 28px;
+  margin-bottom: 20px;
+  height: 40px;
+  font-family: 'Orbitron', sans-serif;
+  text-align: center;
+  letter-spacing: 2px;
+}
+.turn-indicator {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+.board {
+  position: relative;
+}
+
+.winning-line {
+  position: absolute;
+  height: 8px;                  /* thicker line */
+  background: #00f5ff;
+  border-radius: 10px;          /* rounded ends */
+  transform-origin: left center;
+  transform: scaleX(0);
+  opacity: 0;
+  transition: transform 0.6s ease-out, opacity 0.3s ease-in;
+  
+  box-shadow:
+    0 0 10px #00f5ff,
+    0 0 20px #00f5ff,
+    0 0 40px #00f5ff;           /* neon glow */
+}
+
+
+
